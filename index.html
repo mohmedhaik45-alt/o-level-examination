@@ -18,10 +18,10 @@
     }
 
     .container {
-      background: rgba(0, 0, 0, 0.4);
+      background: rgba(255, 255, 255, 0.08);
       padding: 40px 50px;
       border-radius: 16px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
     }
 
     h1 {
@@ -43,7 +43,7 @@
     }
 
     .time-box {
-      background: rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.12);
       padding: 20px;
       border-radius: 12px;
     }
@@ -74,7 +74,7 @@
 <body>
   <div class="container">
     <h1>O LEVEL EXAMINATION</h1>
-    <h2>Countdown to 28 January 2026</h2>
+    <h2>Countdown to 28 February 2026 – 6:00 AM</h2>
 
     <div class="countdown">
       <div class="time-box">
@@ -97,15 +97,15 @@
   </div>
 
   <script>
-    // Target date: 28 January 2026
-    const examDate = new Date('January 28, 2026 00:00:00').getTime();
+    // Target date: 28 February 2026 at 6:00 AM
+    const examDate = new Date('February 28, 2026 06:00:00').getTime();
 
     function updateCountdown() {
       const now = new Date().getTime();
       const distance = examDate - now;
 
       if (distance <= 0) {
-        document.querySelector('.container').innerHTML = '<h1>O LEVEL EXAMINATION</h1><h2>The exam day has arrived. Good luck!</h2>';
+        document.querySelector('.container').innerHTML = '<h1>O LEVEL EXAMINATION</h1><h2>The exam time has arrived. Best of luck!</h2>';
         return;
       }
 
